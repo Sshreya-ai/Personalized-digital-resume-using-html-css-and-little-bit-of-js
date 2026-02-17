@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Digital Resume</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Your Name</h1>
+        <p>Web Developer | AI Enthusiast</p>
+    </header>
+    
+    <section class="bio">
+        <h2>About Me</h2>
+        <p>A short paragraph about yourself.</p>
+    </section>
+    
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Python</li>
+            <li>AI & Machine Learning</li>
+        </ul>
+    </section>
+    
+    <section class="projects">
+        <h2>Recent Projects</h2>
+        <ul>
+            <li><a href="link-to-project">Project 1</a></li>
+            <li><a href="link-to-project">Project 2</a></li>
+        </ul>
+    </section>
+    
+    <footer>
+        <p>Contact me at: <a href="mailto:email@example.com">email@example.com</a></p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
